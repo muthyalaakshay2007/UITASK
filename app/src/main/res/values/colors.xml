@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_dark">#121212</color>
+    <color name="text_dark">#E0E0E0</color>
+    <color name="text_secondary_dark">#B0B0B0</color>
+    <color name="primary_dark">#BB86FC</color>
+    <color name="button_dark">#1F1B24</color>
+    <color name="card_dark">#1E1E1E</color>
+    <color name="error_dark">#CF6679</color>
+    <color name="white">#FFFFFF</color>
+    <color name="blabla">#8AB4F8</color>
+    <color name="nice">#B0B0B0</color>
+    <color name="blublu" >#EAEAEA</color>
+    <color name="ohh">#DDEAFF</color>
+</resources>
